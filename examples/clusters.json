@@ -1,0 +1,14 @@
+[
+  {"cluster_id": "0101-etl-nightly", "name": "etl-nightly", "workload": "jobs", "node_type": "i3.2xlarge",
+   "min_workers": 4, "max_workers": 24, "avg_workers": 18, "avg_cpu_pct": 22, "p95_cpu_pct": 31,
+   "avg_mem_pct": 38, "hours_per_month": 180, "dbu_per_node_hour": 2.0, "photon": false,
+   "runtime": "13.3.x-scala2.12"},
+  {"cluster_id": "0202-analysts", "name": "analysts-shared", "workload": "all_purpose",
+   "node_type": "r5.xlarge", "min_workers": 2, "max_workers": 8, "avg_workers": 3, "avg_cpu_pct": 35,
+   "p95_cpu_pct": 64, "avg_mem_pct": 71, "hours_per_month": 400, "dbu_per_node_hour": 1.0,
+   "photon": true, "runtime": "15.4.x-scala2.12", "autotermination_minutes": 120},
+  {"cluster_id": "0303-stream", "name": "stream-ingest", "workload": "jobs", "node_type": "c5.2xlarge",
+   "min_workers": 6, "max_workers": 6, "avg_workers": 6, "avg_cpu_pct": 81, "p95_cpu_pct": 96,
+   "avg_mem_pct": 55, "hours_per_month": 720, "dbu_per_node_hour": 1.5, "photon": true,
+   "runtime": "15.4.x-scala2.12"}
+]

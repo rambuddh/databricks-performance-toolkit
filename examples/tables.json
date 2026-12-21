@@ -1,0 +1,11 @@
+[
+  {"fqn": "main.sales.orders", "size_bytes": 912680550400, "num_files": 48210,
+   "partition_columns": ["ingest_date"], "days_since_optimize": 40, "days_since_vacuum": null},
+  {"fqn": "main.crm.customers", "size_bytes": 64424509440, "num_files": 512,
+   "clustering_columns": ["customer_id"], "days_since_optimize": 2, "days_since_vacuum": 3},
+  {"fqn": "main.sales.order_items", "size_bytes": 322122547200, "num_files": 2400,
+   "days_since_optimize": 1, "days_since_vacuum": 30},
+  {"fqn": "main.ref.currencies", "size_bytes": 1048576, "num_files": 3},
+  {"fqn": "main.events.clickstream", "size_bytes": 2199023255552, "num_files": 16500,
+   "clustering_columns": ["event_date", "event_type"], "predictive_optimization": true}
+]

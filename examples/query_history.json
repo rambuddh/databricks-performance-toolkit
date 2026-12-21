@@ -1,0 +1,14 @@
+[
+  {"statement_text": "SELECT region, sum(amount) FROM main.sales.orders WHERE order_date >= current_date() - 7 AND status = 'PAID' GROUP BY region",
+   "read_bytes": 180000000000, "total_duration_ms": 94000, "executions": 120},
+  {"statement_text": "WITH recent AS (SELECT * FROM main.sales.orders WHERE order_date >= '2026-11-01') SELECT c.segment, count(*) FROM recent r JOIN main.crm.customers c ON r.customer_id = c.customer_id WHERE c.region = 'GCC' GROUP BY c.segment",
+   "read_bytes": 220000000000, "total_duration_ms": 131000, "executions": 40},
+  {"statement_text": "SELECT * FROM main.sales.orders o WHERE o.customer_id = 1042",
+   "read_bytes": 90000000000, "total_duration_ms": 61000, "executions": 300},
+  {"statement_text": "SELECT oi.sku, sum(oi.qty) FROM main.sales.order_items oi WHERE oi.order_date BETWEEN '2026-10-01' AND '2026-10-31' AND oi.store_id = 17 GROUP BY oi.sku",
+   "read_bytes": 75000000000, "total_duration_ms": 42000, "executions": 90},
+  {"statement_text": "SELECT * FROM main.crm.customers WHERE region = 'GCC' AND segment = 'gold'",
+   "read_bytes": 20000000000, "total_duration_ms": 9000, "executions": 200},
+  {"statement_text": "SELECT event_type, count(*) FROM main.events.clickstream WHERE event_date = current_date() GROUP BY event_type",
+   "read_bytes": 50000000000, "total_duration_ms": 15000, "executions": 500}
+]
